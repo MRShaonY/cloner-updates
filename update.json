@@ -1,1 +1,7 @@
-{"apkUrl":"https://raw.githubusercontent.com/MRShaonY/cloner-updates/main/Cloner.apk","notes":"Fixes the LOADING dialog getting stuck on the Cloner home screen: it now always dismisses itself and can never block the home screen. Installs over the existing Cloner, clone logins and data are preserved. / Home screen-এ LOADING dialog আটকে থাকার সমস্যা ঠিক করা হয়েছে: এখন এটি নিজে থেকেই সরে যাবে। আগের login/data থাকবে।","sha256":"e6f90e635d996c33dc211978a9ecbb84092cdf709f115c1ce9d616831b82fa31","versionCode":417,"versionName":"4.1.7"}
+{
+  "versionCode": 418,
+  "versionName": "4.1.8",
+  "apkUrl": "https://raw.githubusercontent.com/MRShaonY/cloner-updates/main/Cloner.apk",
+  "sha256": "249b8897d646985397dfd3f6172a7a6a50ff9b8cbd6966021b6367c83d95a56e",
+  "notes": "An Update button is now on the Cloner home page, next to the version label: tap it to check for and download updates, no need to go into Settings. Installs over the existing Cloner, clone logins and data are preserved. / এখন Cloner-এর home page-এই Update button আছে, version লেখার পাশে: চাপলেই update check/download হবে, Settings-এ যাওয়া লাগবে না। আগের login/data থাকবে।"
+}
