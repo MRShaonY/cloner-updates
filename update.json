@@ -1,7 +1,7 @@
 {
-  "versionCode": 418,
-  "versionName": "4.1.8",
+  "versionCode": 419,
+  "versionName": "4.1.9",
   "apkUrl": "https://raw.githubusercontent.com/MRShaonY/cloner-updates/main/Cloner.apk",
-  "sha256": "249b8897d646985397dfd3f6172a7a6a50ff9b8cbd6966021b6367c83d95a56e",
-  "notes": "An Update button is now on the Cloner home page, next to the version label: tap it to check for and download updates, no need to go into Settings. Installs over the existing Cloner, clone logins and data are preserved. / এখন Cloner-এর home page-এই Update button আছে, version লেখার পাশে: চাপলেই update check/download হবে, Settings-এ যাওয়া লাগবে না। আগের login/data থাকবে।"
+  "sha256": "5044d56c89db6c06a40d9255172946e21051feab0cc8fd436c01cab50e8a7600",
+  "notes": "Tap the version label or the Update button on the Cloner home page to check for and download updates, no need to go into Settings. Installs over the existing Cloner, clone logins and data are preserved. / এখন home page-এ version লেখা বা Update button — দুটোতেই চাপলেই update check/download হবে, Settings-এ যাওয়া লাগবে না। আগের login/data থাকবে।"
 }
