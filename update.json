@@ -1,7 +1,7 @@
 {
-  "versionCode": 423,
-  "versionName": "4.2.3",
+  "versionCode": 424,
+  "versionName": "4.2.4",
   "apkUrl": "https://raw.githubusercontent.com/MRShaonY/cloner-updates/main/Cloner.apk",
-  "sha256": "8c7bcafe4347b0bd6ca06a55abe5496046568a3362434af868feb5eccc372ba9",
-  "notes": "Fix attempt for Facebook Lite dark screen based on the diagnostic log: Lite crashed on startup reading a null array (split/package info the virtual package manager left empty). PackageInfo/ApplicationInfo arrays (splitNames, split dirs, requested permissions and others) are now populated like the real Android package manager. Installs over existing Cloner, logins/data preserved. If Lite still will not open, save a new diagnostic log. / Diagnostic log অনুযায়ী Facebook Lite dark screen ঠিক করার চেষ্টা: Lite চালু হওয়ার সময় null array পড়ে crash করছিল (split/package তথ্য খালি ছিল)। এখন ওই তথ্য আসল Android-এর মতো সম্পূর্ণ দেওয়া হবে। আগের login/data থাকবে। তবু Lite না খুললে নতুন diagnostic log save করে পাঠাবেন।"
+  "sha256": "a27b438d24b002e71412b3d1b60ccbfc54a055e712c0d6ce4a5ab73815f3bec7",
+  "notes": "Facebook Lite dark-screen fix from the new diagnostic log: Lite crashed in the same millisecond Cloner handed it a fake Play Store PackageInfo whose arrays (signatures etc.) were null. The fake info is removed; Lite now gets the real installed Play Store info from the virtual package manager (GMS on), or a normal not-found. Also adds a Settings gear button at the bottom-right of the home page, next to the + button, for one-tap Settings. Installs over existing Cloner, logins/data preserved. If Lite still will not open, save a new diagnostic log via the gear button. / নতুন diagnostic log অনুযায়ী Facebook Lite dark screen ঠিক করা: Cloner একটা fake Play Store তথ্য দিচ্ছিল যার array-গুলো খালি ছিল, Lite ওটা পড়েই crash করছিল। এখন fake তথ্য সরিয়ে আসল Play Store-এর তথ্য দেওয়া হবে। সঙ্গে home page-এর নিচের ডানদিকে + button-এর পাশে Settings gear button যোগ হয়েছে, এক চাপেই Settings খুলবে। আগের login/data থাকবে। তবু Lite না খুললে gear button দিয়ে নতুন diagnostic log save করে পাঠাবেন।"
 }
