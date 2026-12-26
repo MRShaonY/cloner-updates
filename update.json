@@ -1,7 +1,1 @@
-{
-  "versionCode": 421,
-  "versionName": "4.2.1",
-  "apkUrl": "https://raw.githubusercontent.com/MRShaonY/cloner-updates/main/Cloner.apk",
-  "sha256": "b5b7dd87c80fc7ffc29e1e994ce87ac6effed522451344a197dcb63546b31c6d",
-  "notes": "Attempts to fix Facebook Lite going to a black screen after its splash: split APKs and native libraries for Google services and Lite are now installed completely, and existing installs are repaired in place on first Lite launch (logins/data preserved). If Lite still will not open, Settings now has 'Share diagnostic log' — send that log to Muse so the exact crash can be seen. / Facebook Lite splash-এর পর কালো screen হয়ে যাওয়ার সমস্যা ঠিক করার চেষ্টা: Google services ও Lite-এর split APK আর native library এখন সম্পূর্ণ install হবে, আগের install-ও প্রথম Lite খোলার সময় ঠিক হয়ে যাবে (login/data থাকবে)। তবু Lite না খুললে Settings-এ 'Share diagnostic log' আছে — ওই log-টা Muse-কে পাঠাবেন।"
-}
+{"apkUrl":"https://raw.githubusercontent.com/MRShaonY/cloner-updates/main/Cloner.apk","notes":"The diagnostic log can now be saved, not just shared: Settings > 'Save diagnostic log' writes cloner-diagnostic-<date-time>.txt to the Downloads folder and shows the exact filename, so it can be attached in the Muse chat. The share sheet is still available from the same dialog. Nothing is uploaded automatically. Installs over the existing Cloner, clone logins and data are preserved. / এখন diagnostic log save করা যাবে: Settings > 'Save diagnostic log' চাপলে Downloads folder-এ cloner-diagnostic-<তারিখ-সময়>.txt file তৈরি হবে আর exact নামটা দেখাবে, সেটা Muse chat-এ attach করে পাঠাবেন। আগের login/data থাকবে।","sha256":"ac8ca088fcb48e9a49e10a42c0a7f2daa2dd65aa9e8681e5d3f0fb09e732f0da","versionCode":422,"versionName":"4.2.2"}
