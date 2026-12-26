@@ -1,7 +1,7 @@
 {
-  "versionCode": 420,
-  "versionName": "4.2.0",
+  "versionCode": 421,
+  "versionName": "4.2.1",
   "apkUrl": "https://raw.githubusercontent.com/MRShaonY/cloner-updates/main/Cloner.apk",
-  "sha256": "886d84e741e24436051484eb25487b18179065286fe2305e979ae48d0fb08fc0",
-  "notes": "Google services now work like Clone Master: adding or opening Facebook Lite automatically enables Google services for that User page (no GMS Manager trip), and the Google app icons no longer clutter the home page. WhatsApp-only pages get no Google services, so they stay light. Installs over the existing Cloner, clone logins and data are preserved. / এখন Facebook Lite যোগ করলে বা খুললে ওই User page-এর জন্য Google services নিজে থেকেই চালু হবে, GMS Manager-এ যাওয়া লাগবে না, আর Google app-এর icon home page-এ ভিড় করবে না। শুধু WhatsApp আছে এমন page-এ Google services বসবে না। আগের login/data থাকবে।"
+  "sha256": "b5b7dd87c80fc7ffc29e1e994ce87ac6effed522451344a197dcb63546b31c6d",
+  "notes": "Attempts to fix Facebook Lite going to a black screen after its splash: split APKs and native libraries for Google services and Lite are now installed completely, and existing installs are repaired in place on first Lite launch (logins/data preserved). If Lite still will not open, Settings now has 'Share diagnostic log' — send that log to Muse so the exact crash can be seen. / Facebook Lite splash-এর পর কালো screen হয়ে যাওয়ার সমস্যা ঠিক করার চেষ্টা: Google services ও Lite-এর split APK আর native library এখন সম্পূর্ণ install হবে, আগের install-ও প্রথম Lite খোলার সময় ঠিক হয়ে যাবে (login/data থাকবে)। তবু Lite না খুললে Settings-এ 'Share diagnostic log' আছে — ওই log-টা Muse-কে পাঠাবেন।"
 }
