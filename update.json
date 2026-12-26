@@ -1,7 +1,7 @@
 {
-  "versionCode": 419,
-  "versionName": "4.1.9",
+  "versionCode": 420,
+  "versionName": "4.2.0",
   "apkUrl": "https://raw.githubusercontent.com/MRShaonY/cloner-updates/main/Cloner.apk",
-  "sha256": "5044d56c89db6c06a40d9255172946e21051feab0cc8fd436c01cab50e8a7600",
-  "notes": "Tap the version label or the Update button on the Cloner home page to check for and download updates, no need to go into Settings. Installs over the existing Cloner, clone logins and data are preserved. / এখন home page-এ version লেখা বা Update button — দুটোতেই চাপলেই update check/download হবে, Settings-এ যাওয়া লাগবে না। আগের login/data থাকবে।"
+  "sha256": "886d84e741e24436051484eb25487b18179065286fe2305e979ae48d0fb08fc0",
+  "notes": "Google services now work like Clone Master: adding or opening Facebook Lite automatically enables Google services for that User page (no GMS Manager trip), and the Google app icons no longer clutter the home page. WhatsApp-only pages get no Google services, so they stay light. Installs over the existing Cloner, clone logins and data are preserved. / এখন Facebook Lite যোগ করলে বা খুললে ওই User page-এর জন্য Google services নিজে থেকেই চালু হবে, GMS Manager-এ যাওয়া লাগবে না, আর Google app-এর icon home page-এ ভিড় করবে না। শুধু WhatsApp আছে এমন page-এ Google services বসবে না। আগের login/data থাকবে।"
 }
