@@ -1,7 +1,7 @@
 {
-  "versionCode": 429,
-  "versionName": "4.2.9",
+  "versionCode": 430,
+  "versionName": "4.3.0",
   "apkUrl": "https://raw.githubusercontent.com/MRShaonY/cloner-updates/main/Cloner.apk",
-  "sha256": "d9b130bbd4170a81aba8b2fba512bfc7e48cc44ed9aacc43cd5973a2ccce05ed",
-  "notes": "Facebook Lite exit fix from the 4.2.8 diagnostic log: the coroutines shim dex was in the DexPathList and ART opened it, yet AndroidExceptionPreHandler still was not found, meaning defining it failed (a superclass/interface such as kotlin.coroutines.AbstractCoroutineContextElement is absent or obfuscated in Lite). The shim now also carries the coroutines-core and kotlin.coroutines dependency closure, appended after Lite's own dexes so Lite's classes win, extraction streams the full asset, and a loadClass verification line is logged. Installs over existing Cloner, logins/data preserved. If Lite still exits, save a new diagnostic log via the gear button. / 4.2.8 diagnostic log অনুযায়ী Facebook Lite বন্ধ হওয়ার সমস্যা ঠিক করা: shim dex classloader-এ থাকলেও class define হচ্ছিল না, কারণ তার superclass/interface Lite-এ নেই বা obfuscated। এখন shim-এ coroutines-core ও kotlin.coroutines-এর দরকারি class-গুলোও থাকবে, Lite-এর নিজের class-ই আগে জিতবে। আগের login/data থাকবে। তবু Lite বেরিয়ে গেলে gear button দিয়ে নতুন diagnostic log save করে পাঠাবেন।"
+  "sha256": "243598b72875386d7764a1f195e3bbe52da8c6a498b58d54dc766d5077f9a9fb",
+  "notes": "Facebook Lite exit fix from the 4.2.9 diagnostic log: the coroutines shim class now defines (verify OK), but instantiating it crashed with NoSuchFieldError because Lite's own CoroutineExceptionHandler interface has no static Key field, which the stock shim constructor reads. The shim's AndroidExceptionPreHandler is now a custom build that resolves the key reflectively, and verification instantiates it and logs the resolved key. Installs over existing Cloner, logins/data preserved. If Lite still exits, save a new diagnostic log via the gear button. / 4.2.9 diagnostic log অনুযায়ী Facebook Lite বন্ধ হওয়ার সমস্যা ঠিক করা: shim class define হচ্ছিল, কিন্তু তৈরি করার সময় crash করছিল কারণ Lite-এর CoroutineExceptionHandler-এ Key field নেই। এখন shim ওই key খুঁজে নেবে অন্যভাবে। আগের login/data থাকবে। তবু Lite বেরিয়ে গেলে gear button দিয়ে নতুন diagnostic log save করে পাঠাবেন।"
 }
